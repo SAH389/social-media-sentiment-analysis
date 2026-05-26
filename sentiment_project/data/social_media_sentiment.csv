@@ -1,0 +1,501 @@
+id,date,platform,topic,location,text,sentiment,sentiment_score,likes,retweets,followers
+1,2024-05-05,Instagram,Food,Pune,"Terrible experience, will never use this service again!",Negative,-0.48,839,692,97180
+2,2024-01-17,Twitter,Technology,Mumbai,The meeting has been rescheduled to next Monday.,Neutral,0.04,1905,517,79007
+3,2024-12-25,Reddit,Entertainment,Mumbai,"Wonderful day with family, feeling blessed!",Positive,0.8,3679,603,36563
+4,2024-03-22,LinkedIn,Sports,Delhi,Just got the new update installed on my device.,Neutral,0.1,1273,220,44218
+5,2024-06-25,Reddit,Sports,Kolkata,Just got promoted! Hard work really does pay off!,Positive,0.37,355,747,60317
+6,2024-05-30,Reddit,Health,Delhi,The app keeps crashing every time I try to use it.,Negative,-0.94,4729,196,92449
+7,2024-02-10,Instagram,Health,Bangalore,"The new feature is brilliant, saves me so much time!",Positive,0.84,3113,284,59529
+8,2024-06-30,Instagram,Business,Delhi,Wasted my entire day dealing with their useless service.,Negative,-0.89,584,623,83327
+9,2024-07-13,Facebook,Business,Pune,"The new feature is brilliant, saves me so much time!",Positive,0.41,4562,224,89833
+10,2024-01-17,Facebook,Entertainment,Delhi,"Amazing experience today, feeling so happy and grateful!",Positive,0.46,542,216,74441
+11,2024-09-12,LinkedIn,Business,Hyderabad,Attended a webinar on data analytics this morning.,Neutral,-0.11,1170,271,18401
+12,2024-10-26,LinkedIn,Education,Hyderabad,"Love the new design, very clean and user friendly!",Positive,0.68,2965,224,18231
+13,2024-02-26,Instagram,Business,Mumbai,So frustrated with the constant bugs and crashes!,Negative,-0.47,3458,610,8426
+14,2024-09-27,Facebook,Education,Kolkata,"This tutorial was incredibly helpful, learned so much!",Positive,1.0,94,696,94566
+15,2024-11-24,Facebook,Technology,Delhi,"Love the new design, very clean and user friendly!",Positive,0.83,3561,161,59570
+16,2024-04-01,Reddit,Technology,Kolkata,"Incredible performance, absolutely loved every moment!",Positive,0.98,2444,861,83848
+17,2024-03-23,Reddit,Health,Chennai,"Horrible experience, waited 2 hours and got no response.",Negative,-0.89,4,613,42587
+18,2024-06-06,Instagram,Technology,Mumbai,"Disappointed with the quality, expected so much better.",Negative,-0.35,4647,969,10422
+19,2024-09-29,Instagram,Food,Pune,"Such a heartwarming story, made my whole day better!",Positive,0.87,3893,969,72163
+20,2024-08-04,Instagram,Education,Kolkata,"Outstanding quality, exceeded all my expectations!",Positive,0.91,1647,730,40957
+21,2024-09-21,LinkedIn,Technology,Mumbai,Feeling motivated and ready to crush my goals today!,Positive,0.61,1840,65,44413
+22,2024-04-22,Twitter,Technology,Pune,"Love the new design, very clean and user friendly!",Positive,0.46,482,234,8934
+23,2024-05-01,Facebook,Business,Hyderabad,Attended a webinar on data analytics this morning.,Neutral,-0.17,1755,552,17442
+24,2024-05-04,LinkedIn,Health,Hyderabad,This is the worst experience I have had in a long time.,Negative,-0.6,1559,96,12804
+25,2024-08-27,Twitter,Business,Pune,Wasted my entire day dealing with their useless service.,Negative,-0.7,806,62,52872
+26,2024-04-07,Reddit,Entertainment,Mumbai,"Disappointed with the quality, expected so much better.",Negative,-0.83,3456,187,36609
+27,2024-10-08,Twitter,Technology,Pune,So frustrated with the constant bugs and crashes!,Negative,-0.69,4428,856,2034
+28,2024-09-05,LinkedIn,Food,Kolkata,Currently working on a new project at the office.,Neutral,-0.13,3285,924,7785
+29,2024-05-15,LinkedIn,Sports,Hyderabad,I absolutely love this product! Best purchase ever!,Positive,0.99,4552,677,94263
+30,2024-01-30,Reddit,Business,Chennai,"Horrible experience, waited 2 hours and got no response.",Negative,-0.79,499,765,41204
+31,2024-09-28,Instagram,Technology,Chennai,"Super impressed with the delivery speed, great service!",Positive,0.63,656,871,24456
+32,2024-04-30,LinkedIn,Technology,Chennai,"Just had the best coffee of my life, highly recommend!",Positive,0.77,2016,592,78024
+33,2024-10-25,Reddit,Education,Delhi,"Just had the best coffee of my life, highly recommend!",Positive,0.59,2136,209,87882
+34,2024-03-08,Facebook,Entertainment,Delhi,"The food was cold and tasteless, very disappointing.",Negative,-0.81,594,9,60168
+35,2024-02-07,Reddit,Food,Chennai,This is the worst experience I have had in a long time.,Negative,-0.3,2172,135,45845
+36,2024-03-21,LinkedIn,Health,Chennai,Currently working on a new project at the office.,Neutral,-0.05,2478,626,85817
+37,2024-12-05,Twitter,Food,Delhi,"Poor performance and constant errors, very unreliable.",Negative,-0.79,945,911,14129
+38,2024-11-05,Instagram,Business,Delhi,Customer support was rude and completely unhelpful.,Negative,-0.81,1667,703,83230
+39,2024-01-27,Twitter,Business,Hyderabad,Downloaded the latest version of the software today.,Neutral,-0.0,2266,45,564
+40,2024-05-14,Instagram,Business,Hyderabad,"This movie was fantastic, totally worth watching!",Positive,0.75,4519,722,56157
+41,2024-12-19,Instagram,Education,Bangalore,"Disappointed with the quality, expected so much better.",Negative,-0.95,3024,596,72520
+42,2024-07-05,Twitter,Sports,Mumbai,"This movie was fantastic, totally worth watching!",Positive,0.33,2044,682,13573
+43,2024-07-27,Reddit,Business,Mumbai,"Love the new design, very clean and user friendly!",Positive,0.92,1939,885,21399
+44,2024-01-13,Instagram,Business,Delhi,The package arrived this afternoon as expected.,Neutral,0.15,3372,821,87906
+45,2024-12-25,Twitter,Entertainment,Kolkata,Currently working on a new project at the office.,Neutral,-0.09,317,879,61794
+46,2024-04-26,Instagram,Technology,Pune,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.54,1582,408,43125
+47,2024-05-22,Facebook,Business,Chennai,"Just had the best coffee of my life, highly recommend!",Positive,0.98,3274,695,70382
+48,2024-05-13,Instagram,Education,Delhi,I absolutely love this product! Best purchase ever!,Positive,0.38,313,111,78293
+49,2024-09-18,Twitter,Entertainment,Chennai,"This app is a game changer, highly recommend to everyone!",Positive,0.61,1557,260,5917
+50,2024-10-02,Instagram,Sports,Hyderabad,"Terrible experience, will never use this service again!",Negative,-0.64,573,971,87162
+51,2024-03-04,Facebook,Education,Delhi,The new policy will take effect from next quarter.,Neutral,-0.07,3345,334,52843
+52,2024-08-03,LinkedIn,Business,Pune,"Poor performance and constant errors, very unreliable.",Negative,-0.91,1425,630,74693
+53,2024-06-04,Facebook,Food,Hyderabad,"Love the new design, very clean and user friendly!",Positive,0.88,4751,621,85913
+54,2024-04-19,Reddit,Entertainment,Kolkata,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.61,1390,674,11214
+55,2024-04-30,Facebook,Food,Kolkata,"This tutorial was incredibly helpful, learned so much!",Positive,0.53,1631,150,3301
+56,2024-02-07,LinkedIn,Entertainment,Pune,"Such a heartwarming story, made my whole day better!",Positive,0.73,4715,199,94255
+57,2024-03-16,Twitter,Health,Kolkata,"Terrible packaging, product arrived completely damaged.",Negative,-0.72,873,797,55824
+58,2024-10-12,Instagram,Health,Bangalore,"Outstanding quality, exceeded all my expectations!",Positive,0.63,3739,136,61001
+59,2024-08-14,Reddit,Health,Pune,"Poor performance and constant errors, very unreliable.",Negative,-0.58,4135,436,71910
+60,2024-08-31,LinkedIn,Sports,Kolkata,"So excited about the new update, it's so much better now!",Positive,0.82,2025,860,83679
+61,2024-05-02,Facebook,Entertainment,Bangalore,"Outstanding quality, exceeded all my expectations!",Positive,0.64,2340,240,35714
+62,2024-03-18,Instagram,Entertainment,Pune,"Love the new design, very clean and user friendly!",Positive,0.36,1251,723,28143
+63,2024-08-26,LinkedIn,Technology,Mumbai,"The food here is absolutely delicious, will come back!",Positive,0.53,3441,398,76656
+64,2024-10-21,LinkedIn,Entertainment,Bangalore,Just got the new update installed on my device.,Neutral,0.14,2881,305,98859
+65,2024-10-06,Reddit,Food,Hyderabad,"The food here is absolutely delicious, will come back!",Positive,0.68,1797,279,57225
+66,2024-12-13,LinkedIn,Business,Mumbai,The app keeps crashing every time I try to use it.,Negative,-0.76,3828,941,16828
+67,2024-07-20,Reddit,Education,Pune,The team is working on finalizing the project scope.,Neutral,-0.19,222,85,84346
+68,2024-05-13,LinkedIn,Sports,Mumbai,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.43,3724,334,44336
+69,2024-08-03,Facebook,Health,Bangalore,Switched to a new browser to try something different.,Neutral,-0.09,3852,19,98276
+70,2024-02-05,Twitter,Health,Bangalore,Wasted my entire day dealing with their useless service.,Negative,-0.84,2025,204,2771
+71,2024-12-08,Twitter,Education,Mumbai,"The food was cold and tasteless, very disappointing.",Negative,-0.91,3809,716,33686
+72,2024-02-28,Instagram,Sports,Bangalore,The package arrived this afternoon as expected.,Neutral,0.04,4740,26,40988
+73,2024-04-11,Twitter,Education,Pune,The app keeps crashing every time I try to use it.,Negative,-0.72,1989,104,91482
+74,2024-10-16,Twitter,Sports,Chennai,The new policy will take effect from next quarter.,Neutral,0.12,3509,677,48671
+75,2024-08-03,LinkedIn,Technology,Hyderabad,"This app is a game changer, highly recommend to everyone!",Positive,0.31,2967,650,60358
+76,2024-09-24,Facebook,Education,Kolkata,Never again! This company has completely lost my trust.,Negative,-0.88,4408,793,63472
+77,2024-05-05,Twitter,Sports,Hyderabad,This is the worst experience I have had in a long time.,Negative,-0.81,1997,768,61010
+78,2024-09-10,Facebook,Food,Hyderabad,The app keeps crashing every time I try to use it.,Negative,-0.76,1737,363,33962
+79,2024-05-21,Reddit,Technology,Chennai,"This tutorial was incredibly helpful, learned so much!",Positive,0.79,1565,87,31735
+80,2024-05-03,LinkedIn,Business,Pune,"Terrible packaging, product arrived completely damaged.",Negative,-0.61,4020,458,2360
+81,2024-05-04,Facebook,Business,Chennai,"The new feature is brilliant, saves me so much time!",Positive,0.58,3023,484,72644
+82,2024-10-08,Facebook,Sports,Pune,Never again! This company has completely lost my trust.,Negative,-0.3,3717,277,40289
+83,2024-06-10,Twitter,Business,Chennai,"Great customer service, they really went above and beyond!",Positive,0.8,1516,196,28461
+84,2024-09-25,Reddit,Sports,Bangalore,Lost all my data because of their poor software quality.,Negative,-0.49,1590,303,29916
+85,2024-09-30,Instagram,Sports,Bangalore,"Best decision I ever made, so happy with the results!",Positive,0.31,446,566,38390
+86,2024-09-08,Twitter,Health,Bangalore,Customer support was rude and completely unhelpful.,Negative,-0.55,4702,291,61624
+87,2024-01-27,Facebook,Health,Hyderabad,Cannot believe how bad this product has gotten recently.,Negative,-0.87,934,841,8664
+88,2024-12-17,Twitter,Food,Mumbai,"Just had the best coffee of my life, highly recommend!",Positive,0.7,4610,971,39924
+89,2024-08-01,Reddit,Education,Kolkata,"The new feature is brilliant, saves me so much time!",Positive,0.38,1848,794,68594
+90,2024-10-28,LinkedIn,Sports,Chennai,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.51,493,624,97104
+91,2024-05-15,Twitter,Food,Mumbai,"Wonderful day with family, feeling blessed!",Positive,0.74,1423,565,9938
+92,2024-10-31,LinkedIn,Sports,Bangalore,"The food here is absolutely delicious, will come back!",Positive,0.62,1896,295,92762
+93,2024-04-29,Facebook,Health,Kolkata,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.35,4831,677,26028
+94,2024-03-17,Facebook,Health,Mumbai,"Love the new design, very clean and user friendly!",Positive,0.46,584,61,21847
+95,2024-10-18,Facebook,Entertainment,Bangalore,The new policy will take effect from next quarter.,Neutral,0.1,3839,705,39957
+96,2024-09-09,LinkedIn,Technology,Chennai,Lost all my data because of their poor software quality.,Negative,-0.65,326,910,56726
+97,2024-02-16,Instagram,Business,Kolkata,"Regret buying this, total disappointment all around.",Negative,-0.82,4712,601,2819
+98,2024-03-30,LinkedIn,Education,Pune,The event starts at 7pm at the community center.,Neutral,0.03,3622,938,36558
+99,2024-09-08,Twitter,Entertainment,Delhi,"Super impressed with the delivery speed, great service!",Positive,0.61,3345,341,42181
+100,2024-12-21,LinkedIn,Sports,Pune,"This update ruined everything, please revert the changes!",Negative,-0.77,3280,833,99780
+101,2024-05-09,Facebook,Technology,Kolkata,Extremely overpriced for such poor quality and service.,Negative,-0.94,3311,885,67549
+102,2024-10-04,LinkedIn,Entertainment,Bangalore,Just got the new update installed on my device.,Neutral,0.06,1536,530,47519
+103,2024-01-27,Instagram,Sports,Chennai,"Terrible packaging, product arrived completely damaged.",Negative,-0.56,1073,949,37852
+104,2024-11-18,Reddit,Health,Mumbai,"Such a heartwarming story, made my whole day better!",Positive,0.38,1297,318,72299
+105,2024-02-28,LinkedIn,Technology,Pune,"The food here is absolutely delicious, will come back!",Positive,0.37,1261,510,94026
+106,2024-09-04,LinkedIn,Food,Hyderabad,"Incredible performance, absolutely loved every moment!",Positive,0.59,4515,148,50377
+107,2024-03-10,Twitter,Sports,Kolkata,"This tutorial was incredibly helpful, learned so much!",Positive,0.66,3399,348,66650
+108,2024-06-01,Reddit,Education,Pune,I absolutely love this product! Best purchase ever!,Positive,0.5,4011,886,19576
+109,2024-10-09,Reddit,Entertainment,Hyderabad,"Such a heartwarming story, made my whole day better!",Positive,0.54,2636,890,24827
+110,2024-04-29,LinkedIn,Technology,Delhi,Currently working on a new project at the office.,Neutral,0.03,3874,722,50068
+111,2024-01-19,Instagram,Education,Chennai,"This movie was fantastic, totally worth watching!",Positive,0.65,2719,890,13254
+112,2024-08-21,Twitter,Business,Mumbai,Running a bit late for the morning stand-up call.,Neutral,-0.16,3358,891,85923
+113,2024-05-15,Facebook,Education,Pune,The meeting has been rescheduled to next Monday.,Neutral,-0.01,3256,665,10627
+114,2024-06-11,LinkedIn,Health,Chennai,The team is working on finalizing the project scope.,Neutral,-0.05,294,632,9068
+115,2024-02-16,LinkedIn,Technology,Kolkata,"Best decision I ever made, so happy with the results!",Positive,1.0,823,454,21905
+116,2024-01-29,Facebook,Sports,Delhi,"Terrible experience, will never use this service again!",Negative,-0.97,3528,149,32107
+117,2024-04-02,Instagram,Food,Bangalore,This is the worst experience I have had in a long time.,Negative,-0.52,4992,891,50240
+118,2024-10-25,Instagram,Food,Hyderabad,"The food was cold and tasteless, very disappointing.",Negative,-0.65,2080,470,33566
+119,2024-12-12,Reddit,Food,Bangalore,Extremely overpriced for such poor quality and service.,Negative,-0.37,3618,967,45393
+120,2024-08-05,Facebook,Entertainment,Kolkata,Just updated my profile picture on social media.,Neutral,0.06,2474,203,50522
+121,2024-10-19,Facebook,Education,Delhi,"Weather seems okay today, a bit cloudy outside.",Neutral,-0.11,2418,22,86375
+122,2024-12-17,Twitter,Education,Pune,I absolutely love this product! Best purchase ever!,Positive,0.7,4069,852,37612
+123,2024-06-29,Instagram,Business,Mumbai,Currently working on a new project at the office.,Neutral,0.04,2053,694,99135
+124,2024-11-17,Twitter,Sports,Kolkata,Customer support was rude and completely unhelpful.,Negative,-0.56,3611,34,76065
+125,2024-05-31,Facebook,Business,Hyderabad,"This movie was fantastic, totally worth watching!",Positive,0.36,1438,205,17422
+126,2024-05-19,Instagram,Sports,Kolkata,The quarterly results have been published online.,Neutral,0.01,3947,990,38784
+127,2024-08-27,Twitter,Food,Kolkata,Cannot believe how bad this product has gotten recently.,Negative,-0.44,1848,880,88747
+128,2024-10-12,Facebook,Technology,Kolkata,The app keeps crashing every time I try to use it.,Negative,-0.32,3232,14,34763
+129,2024-12-10,Facebook,Education,Hyderabad,Extremely overpriced for such poor quality and service.,Negative,-0.74,3043,110,88552
+130,2024-10-14,Facebook,Education,Mumbai,I absolutely love this product! Best purchase ever!,Positive,0.73,517,650,60952
+131,2024-02-29,Instagram,Technology,Bangalore,Just updated my profile picture on social media.,Neutral,0.06,2493,504,15320
+132,2024-08-20,Facebook,Business,Pune,"Love the new design, very clean and user friendly!",Positive,0.39,4425,429,77083
+133,2024-12-01,Twitter,Health,Hyderabad,Customer support was rude and completely unhelpful.,Negative,-0.38,3343,961,36766
+134,2024-08-15,Instagram,Health,Delhi,Feeling motivated and ready to crush my goals today!,Positive,0.45,813,702,48247
+135,2024-05-21,Instagram,Technology,Kolkata,Wasted my entire day dealing with their useless service.,Negative,-0.96,3725,93,86970
+136,2024-01-26,Facebook,Food,Mumbai,"This tutorial was incredibly helpful, learned so much!",Positive,0.98,4625,210,9092
+137,2024-04-20,Instagram,Sports,Kolkata,The team is working on finalizing the project scope.,Neutral,-0.12,1208,807,78216
+138,2024-10-03,Facebook,Health,Mumbai,"This movie was fantastic, totally worth watching!",Positive,0.99,900,676,3479
+139,2024-05-01,Reddit,Sports,Bangalore,Feeling motivated and ready to crush my goals today!,Positive,0.85,1427,271,6968
+140,2024-02-02,LinkedIn,Entertainment,Kolkata,"The food here is absolutely delicious, will come back!",Positive,0.67,2965,525,77912
+141,2024-11-10,Twitter,Business,Kolkata,"Outstanding quality, exceeded all my expectations!",Positive,0.46,4271,308,60136
+142,2024-09-02,LinkedIn,Entertainment,Pune,"Terrible experience, will never use this service again!",Negative,-0.96,884,502,93475
+143,2024-06-13,Reddit,Food,Bangalore,The meeting has been rescheduled to next Monday.,Neutral,0.16,1033,281,81930
+144,2024-07-14,Reddit,Education,Delhi,"Poor performance and constant errors, very unreliable.",Negative,-0.5,3716,517,79454
+145,2024-11-29,Reddit,Business,Kolkata,"Great customer service, they really went above and beyond!",Positive,0.9,1761,440,59286
+146,2024-08-20,LinkedIn,Entertainment,Pune,The library closes at 8pm on weekdays.,Neutral,-0.06,778,320,56036
+147,2024-03-19,LinkedIn,Technology,Bangalore,"Incredible performance, absolutely loved every moment!",Positive,0.56,699,95,56706
+148,2024-10-11,Twitter,Education,Chennai,Feeling motivated and ready to crush my goals today!,Positive,0.87,4601,337,87919
+149,2024-08-04,Twitter,Sports,Chennai,Feeling motivated and ready to crush my goals today!,Positive,0.91,2559,360,13679
+150,2024-09-03,Instagram,Health,Bangalore,"Horrible experience, waited 2 hours and got no response.",Negative,-0.89,2868,865,73010
+151,2024-08-07,Reddit,Health,Kolkata,"Incredible performance, absolutely loved every moment!",Positive,0.7,4560,26,79922
+152,2024-05-19,Facebook,Sports,Delhi,The event starts at 7pm at the community center.,Neutral,-0.19,50,185,18876
+153,2024-11-20,Twitter,Technology,Pune,The app keeps crashing every time I try to use it.,Negative,-0.95,4345,220,49408
+154,2024-06-08,Facebook,Health,Chennai,"This app is a game changer, highly recommend to everyone!",Positive,0.41,4884,86,6995
+155,2024-02-11,Facebook,Entertainment,Pune,"This tutorial was incredibly helpful, learned so much!",Positive,0.33,3473,497,79670
+156,2024-09-19,Twitter,Sports,Hyderabad,"Incredible performance, absolutely loved every moment!",Positive,0.45,908,290,88995
+157,2024-06-06,Twitter,Food,Hyderabad,"Terrible packaging, product arrived completely damaged.",Negative,-0.63,4909,56,1107
+158,2024-05-10,Facebook,Sports,Bangalore,"Wonderful day with family, feeling blessed!",Positive,0.84,63,509,98012
+159,2024-12-26,Instagram,Education,Chennai,"This movie was fantastic, totally worth watching!",Positive,0.57,2901,73,52144
+160,2024-08-23,Twitter,Health,Delhi,Went to the store today to pick up a few things.,Neutral,-0.03,4716,439,75256
+161,2024-07-26,Twitter,Sports,Mumbai,"The food here is absolutely delicious, will come back!",Positive,0.5,3769,851,90488
+162,2024-02-24,Instagram,Entertainment,Chennai,The meeting has been rescheduled to next Monday.,Neutral,-0.03,3280,536,10408
+163,2024-04-23,Facebook,Health,Mumbai,"Best decision I ever made, so happy with the results!",Positive,0.82,625,522,83098
+164,2024-06-27,Facebook,Business,Kolkata,"Outstanding quality, exceeded all my expectations!",Positive,0.44,1209,241,13574
+165,2024-03-19,Twitter,Food,Kolkata,"Wonderful day with family, feeling blessed!",Positive,0.42,4047,475,98986
+166,2024-10-16,Reddit,Sports,Kolkata,This is the worst experience I have had in a long time.,Negative,-0.69,2589,154,57740
+167,2024-05-20,Reddit,Technology,Delhi,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.74,4156,75,40785
+168,2024-05-26,Twitter,Business,Kolkata,"Worst product I have ever bought, complete waste of money.",Negative,-0.96,739,629,77967
+169,2024-01-22,LinkedIn,Health,Chennai,Extremely overpriced for such poor quality and service.,Negative,-0.59,1542,329,79399
+170,2024-08-18,Twitter,Health,Kolkata,Customer support was rude and completely unhelpful.,Negative,-0.33,2813,731,11153
+171,2024-12-28,LinkedIn,Entertainment,Chennai,"This update ruined everything, please revert the changes!",Negative,-0.97,4282,624,20907
+172,2024-06-22,Reddit,Technology,Kolkata,"Best decision I ever made, so happy with the results!",Positive,0.57,2741,67,43313
+173,2024-12-02,Reddit,Health,Mumbai,Just got promoted! Hard work really does pay off!,Positive,0.5,2730,83,76480
+174,2024-12-01,LinkedIn,Food,Chennai,Wasted my entire day dealing with their useless service.,Negative,-0.78,694,317,73359
+175,2024-12-09,Reddit,Technology,Pune,"This app is a game changer, highly recommend to everyone!",Positive,0.87,3468,520,47525
+176,2024-04-19,Facebook,Health,Hyderabad,"Best decision I ever made, so happy with the results!",Positive,0.43,1572,231,18130
+177,2024-02-21,Reddit,Health,Chennai,"Best decision I ever made, so happy with the results!",Positive,0.89,4313,38,86860
+178,2024-07-11,Instagram,Food,Mumbai,"This tutorial was incredibly helpful, learned so much!",Positive,0.39,1356,738,57466
+179,2024-05-01,LinkedIn,Education,Delhi,Feeling motivated and ready to crush my goals today!,Positive,0.77,3677,239,70093
+180,2024-04-09,Facebook,Business,Chennai,"Such a heartwarming story, made my whole day better!",Positive,0.93,3609,472,37032
+181,2024-03-23,Instagram,Health,Chennai,Downloaded the latest version of the software today.,Neutral,0.01,1133,893,32868
+182,2024-10-10,Twitter,Business,Kolkata,"Such a heartwarming story, made my whole day better!",Positive,0.91,4226,871,16441
+183,2024-09-19,Instagram,Health,Hyderabad,"So excited about the new update, it's so much better now!",Positive,0.49,751,969,29202
+184,2024-07-31,Twitter,Entertainment,Chennai,The quarterly results have been published online.,Neutral,0.17,3063,241,50715
+185,2024-06-12,Twitter,Health,Pune,The quarterly results have been published online.,Neutral,-0.11,2746,810,19242
+186,2024-08-29,Instagram,Health,Pune,"Best decision I ever made, so happy with the results!",Positive,0.94,3842,459,80754
+187,2024-04-20,Instagram,Education,Pune,"Just had the best coffee of my life, highly recommend!",Positive,0.31,4987,540,55576
+188,2024-03-03,Twitter,Food,Hyderabad,"Best decision I ever made, so happy with the results!",Positive,0.47,3744,64,14630
+189,2024-01-09,Reddit,Education,Mumbai,The conference will be held virtually this year.,Neutral,0.04,1176,298,56361
+190,2024-08-01,Instagram,Business,Pune,Feeling motivated and ready to crush my goals today!,Positive,0.47,701,536,47365
+191,2024-09-16,Reddit,Technology,Hyderabad,"Outstanding quality, exceeded all my expectations!",Positive,0.68,3851,44,83418
+192,2024-01-09,Facebook,Health,Bangalore,Feeling motivated and ready to crush my goals today!,Positive,0.48,2824,246,96168
+193,2024-06-19,Instagram,Technology,Delhi,"Disappointed with the quality, expected so much better.",Negative,-0.46,4472,346,84352
+194,2024-09-02,Instagram,Health,Mumbai,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.99,516,733,60088
+195,2024-04-12,Twitter,Sports,Delhi,"Wonderful day with family, feeling blessed!",Positive,0.33,4222,407,71276
+196,2024-04-07,Facebook,Sports,Kolkata,"Worst product I have ever bought, complete waste of money.",Negative,-0.47,391,886,86048
+197,2024-08-11,LinkedIn,Business,Hyderabad,"Great customer service, they really went above and beyond!",Positive,0.86,3167,347,24586
+198,2024-09-22,Facebook,Health,Bangalore,"Terrible packaging, product arrived completely damaged.",Negative,-0.74,3477,80,56540
+199,2024-06-13,Twitter,Technology,Delhi,"This update ruined everything, please revert the changes!",Negative,-0.62,2421,313,58547
+200,2024-08-15,Facebook,Entertainment,Bangalore,Never again! This company has completely lost my trust.,Negative,-0.88,2888,629,57108
+201,2024-11-22,LinkedIn,Sports,Chennai,"Amazing experience today, feeling so happy and grateful!",Positive,0.35,1310,975,4181
+202,2024-08-12,Twitter,Food,Bangalore,"This tutorial was incredibly helpful, learned so much!",Positive,0.77,1933,797,84662
+203,2024-01-17,Reddit,Food,Pune,Just got promoted! Hard work really does pay off!,Positive,0.96,3685,971,48723
+204,2024-09-28,Facebook,Entertainment,Delhi,"Just had the best coffee of my life, highly recommend!",Positive,0.7,2283,255,14969
+205,2024-07-17,Reddit,Technology,Delhi,"So excited about the new update, it's so much better now!",Positive,0.65,2132,720,58593
+206,2024-09-08,Instagram,Technology,Mumbai,"This tutorial was incredibly helpful, learned so much!",Positive,0.5,606,462,22730
+207,2024-12-15,Facebook,Business,Delhi,Running a bit late for the morning stand-up call.,Neutral,0.2,531,563,71163
+208,2024-12-30,Instagram,Health,Delhi,"Best decision I ever made, so happy with the results!",Positive,0.9,4167,229,16007
+209,2024-09-09,Twitter,Sports,Chennai,Finished reading the report and submitted it on time.,Neutral,-0.11,4688,377,61363
+210,2024-02-14,Twitter,Sports,Hyderabad,The team is working on finalizing the project scope.,Neutral,-0.15,3921,538,53943
+211,2024-06-11,Twitter,Entertainment,Hyderabad,Received an email about the upcoming system maintenance.,Neutral,-0.17,4238,352,16921
+212,2024-04-03,Instagram,Entertainment,Chennai,The team is working on finalizing the project scope.,Neutral,0.06,453,851,16374
+213,2024-06-14,Instagram,Sports,Chennai,Absolutely disgusted with how they handled this situation.,Negative,-0.88,2326,866,10436
+214,2024-11-16,Facebook,Education,Chennai,"Love the new design, very clean and user friendly!",Positive,0.49,765,514,84115
+215,2024-12-03,Reddit,Business,Chennai,"Super impressed with the delivery speed, great service!",Positive,0.41,2765,862,73974
+216,2024-11-24,Reddit,Sports,Pune,I absolutely love this product! Best purchase ever!,Positive,0.36,1726,785,75091
+217,2024-11-17,Reddit,Sports,Pune,I absolutely love this product! Best purchase ever!,Positive,0.65,2474,494,32196
+218,2024-02-07,Twitter,Food,Hyderabad,Switched to a new browser to try something different.,Neutral,-0.08,3404,495,60975
+219,2024-06-12,Facebook,Entertainment,Mumbai,"This tutorial was incredibly helpful, learned so much!",Positive,0.4,3035,527,73716
+220,2024-05-16,LinkedIn,Food,Mumbai,"The new feature is brilliant, saves me so much time!",Positive,0.63,793,51,38138
+221,2024-03-22,Facebook,Education,Pune,The new policy will take effect from next quarter.,Neutral,-0.03,2561,194,20985
+222,2024-06-06,LinkedIn,Technology,Bangalore,Very unhappy with the misleading advertisement.,Negative,-0.67,3221,517,60030
+223,2024-01-25,Twitter,Sports,Hyderabad,Tried the new restaurant that opened down the street.,Neutral,0.03,4894,903,85855
+224,2024-02-25,LinkedIn,Food,Delhi,Absolutely disgusted with how they handled this situation.,Negative,-0.62,2996,782,52955
+225,2024-10-14,Instagram,Sports,Chennai,Just got promoted! Hard work really does pay off!,Positive,0.34,2364,75,50739
+226,2024-11-15,Reddit,Technology,Mumbai,"Poor performance and constant errors, very unreliable.",Negative,-0.8,792,403,49015
+227,2024-07-06,Instagram,Food,Chennai,Attended a webinar on data analytics this morning.,Neutral,0.02,4170,411,65646
+228,2024-06-19,LinkedIn,Education,Hyderabad,"Amazing experience today, feeling so happy and grateful!",Positive,0.4,1220,620,67668
+229,2024-07-20,Reddit,Business,Kolkata,"This tutorial was incredibly helpful, learned so much!",Positive,0.52,2451,607,44189
+230,2024-12-28,Reddit,Sports,Hyderabad,Very unhappy with the misleading advertisement.,Negative,-0.63,136,377,43516
+231,2024-12-18,Twitter,Education,Hyderabad,Never again! This company has completely lost my trust.,Negative,-0.59,2175,990,86029
+232,2024-01-27,Reddit,Entertainment,Mumbai,Received an email about the upcoming system maintenance.,Neutral,0.03,4294,644,94626
+233,2024-12-14,Instagram,Technology,Chennai,The app keeps crashing every time I try to use it.,Negative,-0.9,900,195,2582
+234,2024-12-19,Instagram,Entertainment,Chennai,"The food here is absolutely delicious, will come back!",Positive,0.41,3863,893,96547
+235,2024-10-14,Facebook,Business,Hyderabad,Customer support was rude and completely unhelpful.,Negative,-0.64,4304,385,41224
+236,2024-06-24,Reddit,Sports,Pune,Running a bit late for the morning stand-up call.,Neutral,0.16,2165,624,63562
+237,2024-06-01,Instagram,Sports,Kolkata,"The new feature is brilliant, saves me so much time!",Positive,0.5,2367,721,27268
+238,2024-06-27,Reddit,Health,Pune,"Terrible packaging, product arrived completely damaged.",Negative,-0.78,2240,294,16074
+239,2024-07-21,Facebook,Health,Kolkata,"Poor performance and constant errors, very unreliable.",Negative,-0.73,1199,297,5613
+240,2024-08-14,Facebook,Business,Hyderabad,"Just had the best coffee of my life, highly recommend!",Positive,0.54,1752,206,70692
+241,2024-03-11,Twitter,Education,Pune,"Love the new design, very clean and user friendly!",Positive,0.79,4807,245,31879
+242,2024-04-29,Twitter,Technology,Hyderabad,"Outstanding quality, exceeded all my expectations!",Positive,0.46,2705,734,62018
+243,2024-10-08,Instagram,Entertainment,Pune,"This movie was fantastic, totally worth watching!",Positive,0.3,3896,488,85367
+244,2024-11-26,Twitter,Health,Bangalore,"Best decision I ever made, so happy with the results!",Positive,0.52,4703,237,70243
+245,2024-03-30,LinkedIn,Health,Mumbai,"Worst product I have ever bought, complete waste of money.",Negative,-0.36,297,856,52134
+246,2024-05-28,Twitter,Technology,Delhi,The package arrived this afternoon as expected.,Neutral,0.17,4652,617,14164
+247,2024-11-24,Reddit,Education,Hyderabad,Attended a webinar on data analytics this morning.,Neutral,-0.09,1099,871,66188
+248,2024-06-18,Instagram,Business,Hyderabad,"Horrible experience, waited 2 hours and got no response.",Negative,-0.43,2107,735,24505
+249,2024-10-17,Instagram,Food,Chennai,"This app is a game changer, highly recommend to everyone!",Positive,0.85,3321,846,56159
+250,2024-02-18,Instagram,Food,Hyderabad,So frustrated with the constant bugs and crashes!,Negative,-0.72,2650,958,32612
+251,2024-05-16,Facebook,Sports,Chennai,Just got promoted! Hard work really does pay off!,Positive,0.46,4693,11,34382
+252,2024-03-01,LinkedIn,Sports,Mumbai,"The food was cold and tasteless, very disappointing.",Negative,-0.96,3321,702,65966
+253,2024-11-23,Facebook,Sports,Chennai,Just updated my profile picture on social media.,Neutral,0.08,1809,224,17607
+254,2024-11-06,Facebook,Entertainment,Pune,Extremely overpriced for such poor quality and service.,Negative,-0.48,4499,934,61812
+255,2024-12-14,Reddit,Health,Kolkata,Tried the new restaurant that opened down the street.,Neutral,0.1,670,538,58656
+256,2024-10-15,Twitter,Technology,Kolkata,Wasted my entire day dealing with their useless service.,Negative,-0.95,4486,924,66355
+257,2024-06-16,Reddit,Entertainment,Bangalore,"Love the new design, very clean and user friendly!",Positive,0.4,1682,734,76534
+258,2024-01-29,LinkedIn,Food,Chennai,Very unhappy with the misleading advertisement.,Negative,-0.69,3403,467,74012
+259,2024-06-06,Twitter,Entertainment,Delhi,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.77,24,763,28660
+260,2024-12-24,Twitter,Education,Bangalore,"Worst product I have ever bought, complete waste of money.",Negative,-0.7,565,956,61975
+261,2024-03-10,LinkedIn,Sports,Hyderabad,"The food here is absolutely delicious, will come back!",Positive,0.43,3674,890,49579
+262,2024-06-27,Twitter,Food,Chennai,"Love the new design, very clean and user friendly!",Positive,0.39,3219,541,16791
+263,2024-01-12,Facebook,Entertainment,Pune,"The food was cold and tasteless, very disappointing.",Negative,-0.42,4460,434,69821
+264,2024-06-26,Instagram,Sports,Mumbai,"The new feature is brilliant, saves me so much time!",Positive,0.47,924,32,86633
+265,2024-02-04,Twitter,Education,Bangalore,I absolutely love this product! Best purchase ever!,Positive,0.47,3657,612,88183
+266,2024-01-23,LinkedIn,Entertainment,Mumbai,"Worst product I have ever bought, complete waste of money.",Negative,-0.83,4421,222,98978
+267,2024-05-28,Instagram,Health,Pune,Went to the store today to pick up a few things.,Neutral,-0.14,4719,326,75790
+268,2024-03-14,Reddit,Food,Hyderabad,Cannot believe how bad this product has gotten recently.,Negative,-0.83,2461,281,8089
+269,2024-03-30,LinkedIn,Education,Hyderabad,This is the worst experience I have had in a long time.,Negative,-0.38,384,995,45243
+270,2024-06-12,LinkedIn,Entertainment,Mumbai,Switched to a new browser to try something different.,Neutral,0.11,2456,385,24201
+271,2024-04-25,Facebook,Health,Pune,The conference will be held virtually this year.,Neutral,-0.1,1182,825,60789
+272,2024-08-01,Reddit,Education,Mumbai,The team is working on finalizing the project scope.,Neutral,-0.03,3181,248,33522
+273,2024-07-08,Twitter,Education,Pune,"Just had the best coffee of my life, highly recommend!",Positive,0.95,1560,52,35287
+274,2024-02-07,Instagram,Health,Kolkata,"This tutorial was incredibly helpful, learned so much!",Positive,0.72,4813,741,88108
+275,2024-06-19,Facebook,Technology,Mumbai,"Terrible packaging, product arrived completely damaged.",Negative,-0.85,1556,985,97286
+276,2024-12-22,Reddit,Business,Mumbai,"Such a heartwarming story, made my whole day better!",Positive,0.94,3249,937,31469
+277,2024-09-30,Facebook,Sports,Delhi,Absolutely disgusted with how they handled this situation.,Negative,-0.73,2946,525,65279
+278,2024-06-12,Instagram,Sports,Delhi,"Terrible packaging, product arrived completely damaged.",Negative,-0.47,3390,46,73831
+279,2024-10-10,Reddit,Education,Pune,Finished reading the report and submitted it on time.,Neutral,-0.19,3420,302,20076
+280,2024-05-05,LinkedIn,Education,Pune,"The new feature is brilliant, saves me so much time!",Positive,0.57,2765,263,64144
+281,2024-06-29,Instagram,Food,Pune,The conference will be held virtually this year.,Neutral,-0.02,4477,500,24223
+282,2024-01-31,Reddit,Technology,Kolkata,The team is working on finalizing the project scope.,Neutral,0.2,608,967,87684
+283,2024-11-18,Instagram,Technology,Pune,I absolutely love this product! Best purchase ever!,Positive,0.59,1237,9,28768
+284,2024-11-22,Reddit,Entertainment,Pune,Wasted my entire day dealing with their useless service.,Negative,-0.96,3996,16,966
+285,2024-09-28,Facebook,Education,Delhi,Never again! This company has completely lost my trust.,Negative,-0.99,140,514,91569
+286,2024-02-19,Reddit,Food,Mumbai,"This update ruined everything, please revert the changes!",Negative,-0.93,1572,634,69103
+287,2024-07-22,Twitter,Sports,Hyderabad,Feeling motivated and ready to crush my goals today!,Positive,0.49,3760,578,31977
+288,2024-02-11,Twitter,Technology,Hyderabad,Currently working on a new project at the office.,Neutral,-0.08,3106,386,72543
+289,2024-02-12,LinkedIn,Health,Hyderabad,"Terrible experience, will never use this service again!",Negative,-0.51,2713,579,12599
+290,2024-12-20,Reddit,Entertainment,Delhi,Went to the store today to pick up a few things.,Neutral,-0.11,381,946,9844
+291,2024-10-15,Twitter,Food,Kolkata,Lost all my data because of their poor software quality.,Negative,-0.37,2576,16,27252
+292,2024-06-02,Instagram,Education,Mumbai,The app keeps crashing every time I try to use it.,Negative,-0.35,4642,854,51107
+293,2024-03-12,Twitter,Education,Pune,"Poor performance and constant errors, very unreliable.",Negative,-0.77,2833,54,12903
+294,2024-11-10,Reddit,Entertainment,Kolkata,"Just had the best coffee of my life, highly recommend!",Positive,0.54,2673,30,83215
+295,2024-07-01,Reddit,Entertainment,Hyderabad,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.64,1521,696,76891
+296,2024-05-31,Instagram,Business,Bangalore,So frustrated with the constant bugs and crashes!,Negative,-0.46,672,274,20314
+297,2024-06-11,Facebook,Technology,Bangalore,"This movie was fantastic, totally worth watching!",Positive,0.82,42,965,40505
+298,2024-02-14,Instagram,Entertainment,Hyderabad,"Incredible performance, absolutely loved every moment!",Positive,0.37,4562,568,67266
+299,2024-10-10,Twitter,Education,Chennai,I absolutely love this product! Best purchase ever!,Positive,0.36,2657,884,50593
+300,2024-02-13,Reddit,Food,Chennai,"The food here is absolutely delicious, will come back!",Positive,0.57,4268,173,89925
+301,2024-05-17,LinkedIn,Food,Bangalore,"This movie was fantastic, totally worth watching!",Positive,0.49,1369,445,36270
+302,2024-07-03,Facebook,Food,Pune,"Such a heartwarming story, made my whole day better!",Positive,0.85,4061,608,80928
+303,2024-01-04,LinkedIn,Sports,Kolkata,"Great customer service, they really went above and beyond!",Positive,0.39,3112,823,43293
+304,2024-11-29,Reddit,Food,Delhi,"The food here is absolutely delicious, will come back!",Positive,0.87,2626,617,91233
+305,2024-07-22,Facebook,Sports,Pune,"This app is a game changer, highly recommend to everyone!",Positive,0.42,4022,990,75581
+306,2024-07-20,Facebook,Technology,Chennai,Attended a webinar on data analytics this morning.,Neutral,-0.05,1636,606,71616
+307,2024-08-24,Instagram,Entertainment,Kolkata,"Love the new design, very clean and user friendly!",Positive,0.32,2386,851,90911
+308,2024-03-12,Facebook,Food,Delhi,"The food here is absolutely delicious, will come back!",Positive,0.77,1262,732,55560
+309,2024-11-02,LinkedIn,Education,Hyderabad,The meeting has been rescheduled to next Monday.,Neutral,-0.02,4377,518,90763
+310,2024-07-03,Reddit,Education,Pune,"Amazing experience today, feeling so happy and grateful!",Positive,0.85,696,111,32636
+311,2024-11-09,Twitter,Education,Pune,Wasted my entire day dealing with their useless service.,Negative,-0.88,3273,990,98755
+312,2024-02-20,Facebook,Food,Chennai,"The food here is absolutely delicious, will come back!",Positive,0.37,4249,571,76189
+313,2024-07-19,LinkedIn,Health,Pune,"The food was cold and tasteless, very disappointing.",Negative,-0.69,4821,707,65697
+314,2024-05-31,LinkedIn,Technology,Bangalore,I absolutely love this product! Best purchase ever!,Positive,0.64,1160,356,40980
+315,2024-06-27,LinkedIn,Technology,Hyderabad,"Wonderful day with family, feeling blessed!",Positive,0.66,3706,326,8904
+316,2024-06-24,Twitter,Business,Kolkata,"Great customer service, they really went above and beyond!",Positive,0.32,1346,952,97157
+317,2024-06-18,Reddit,Entertainment,Hyderabad,"So excited about the new update, it's so much better now!",Positive,0.69,1899,816,53190
+318,2024-08-09,LinkedIn,Technology,Pune,"This update ruined everything, please revert the changes!",Negative,-0.55,1616,460,77721
+319,2024-04-15,Facebook,Health,Pune,I absolutely love this product! Best purchase ever!,Positive,0.79,512,591,13436
+320,2024-06-15,Instagram,Entertainment,Bangalore,The team is working on finalizing the project scope.,Neutral,-0.13,2149,686,64257
+321,2024-11-08,LinkedIn,Education,Bangalore,Cannot believe how bad this product has gotten recently.,Negative,-0.58,2850,360,60112
+322,2024-10-29,Twitter,Business,Mumbai,Absolutely disgusted with how they handled this situation.,Negative,-0.36,2565,120,31370
+323,2024-03-13,Reddit,Entertainment,Hyderabad,"So excited about the new update, it's so much better now!",Positive,0.56,4885,141,75440
+324,2024-10-02,Instagram,Education,Mumbai,"So excited about the new update, it's so much better now!",Positive,0.64,4011,295,18488
+325,2024-07-02,Twitter,Entertainment,Mumbai,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.73,1598,834,50424
+326,2024-07-28,LinkedIn,Entertainment,Pune,Downloaded the latest version of the software today.,Neutral,0.06,3636,500,22022
+327,2024-04-22,Facebook,Technology,Delhi,I absolutely love this product! Best purchase ever!,Positive,0.86,1841,550,37936
+328,2024-09-10,Reddit,Education,Bangalore,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.7,4691,116,35212
+329,2024-01-22,LinkedIn,Education,Mumbai,The quarterly results have been published online.,Neutral,0.02,3482,104,96567
+330,2024-01-17,LinkedIn,Sports,Delhi,Currently working on a new project at the office.,Neutral,-0.08,712,449,15486
+331,2024-10-28,Facebook,Health,Pune,Currently working on a new project at the office.,Neutral,-0.12,4999,647,56220
+332,2024-04-15,Twitter,Education,Delhi,"This movie was fantastic, totally worth watching!",Positive,0.85,4360,287,78331
+333,2024-05-29,Facebook,Education,Delhi,Cannot believe how bad this product has gotten recently.,Negative,-0.31,4214,921,89137
+334,2024-07-29,Twitter,Sports,Kolkata,Finished reading the report and submitted it on time.,Neutral,0.19,1039,718,17492
+335,2024-12-12,LinkedIn,Entertainment,Mumbai,"This app is a game changer, highly recommend to everyone!",Positive,0.88,4730,647,35321
+336,2024-11-20,Twitter,Entertainment,Chennai,The app keeps crashing every time I try to use it.,Negative,-0.68,2279,711,48474
+337,2024-01-02,Twitter,Business,Hyderabad,"Terrible packaging, product arrived completely damaged.",Negative,-0.77,2934,870,8400
+338,2024-08-07,Instagram,Entertainment,Delhi,Switched to a new browser to try something different.,Neutral,-0.11,2644,848,37271
+339,2024-09-05,Facebook,Business,Kolkata,"Super impressed with the delivery speed, great service!",Positive,0.39,396,47,13151
+340,2024-03-21,LinkedIn,Entertainment,Bangalore,Extremely overpriced for such poor quality and service.,Negative,-0.99,3504,207,90355
+341,2024-05-20,Twitter,Business,Delhi,Just updated my profile picture on social media.,Neutral,-0.14,2051,84,48838
+342,2024-11-16,Facebook,Business,Pune,"This update ruined everything, please revert the changes!",Negative,-0.96,1918,439,86015
+343,2024-09-01,Twitter,Food,Chennai,"Great customer service, they really went above and beyond!",Positive,0.3,1852,531,89226
+344,2024-03-02,LinkedIn,Business,Mumbai,I absolutely love this product! Best purchase ever!,Positive,0.79,3913,72,30108
+345,2024-07-07,Facebook,Food,Hyderabad,"Great customer service, they really went above and beyond!",Positive,0.37,1090,656,88853
+346,2024-11-08,Instagram,Entertainment,Delhi,"Outstanding quality, exceeded all my expectations!",Positive,0.69,1745,643,98177
+347,2024-08-14,Instagram,Technology,Bangalore,"The food here is absolutely delicious, will come back!",Positive,0.73,1146,770,16242
+348,2024-08-07,Facebook,Health,Mumbai,The app keeps crashing every time I try to use it.,Negative,-0.75,2029,283,84591
+349,2024-11-07,Facebook,Health,Pune,"Love the new design, very clean and user friendly!",Positive,0.72,219,868,86398
+350,2024-09-17,Instagram,Business,Hyderabad,Tried the new restaurant that opened down the street.,Neutral,0.01,2421,661,7252
+351,2024-02-27,Instagram,Entertainment,Pune,Currently working on a new project at the office.,Neutral,-0.0,4865,72,69343
+352,2024-06-11,Instagram,Entertainment,Kolkata,Just got the new update installed on my device.,Neutral,0.19,4656,430,47995
+353,2024-02-07,Twitter,Education,Bangalore,"This update ruined everything, please revert the changes!",Negative,-0.47,112,268,28377
+354,2024-07-22,Reddit,Sports,Pune,"Amazing experience today, feeling so happy and grateful!",Positive,0.96,4104,785,54551
+355,2024-10-01,Reddit,Education,Mumbai,Just got promoted! Hard work really does pay off!,Positive,0.36,2273,85,40720
+356,2024-03-20,Reddit,Sports,Hyderabad,"Wonderful day with family, feeling blessed!",Positive,0.98,4804,649,85275
+357,2024-08-11,Instagram,Technology,Mumbai,So frustrated with the constant bugs and crashes!,Negative,-0.78,706,946,57048
+358,2024-06-07,Instagram,Technology,Bangalore,"This tutorial was incredibly helpful, learned so much!",Positive,0.73,1124,718,1587
+359,2024-05-12,Instagram,Sports,Mumbai,Feeling motivated and ready to crush my goals today!,Positive,0.67,2201,750,15573
+360,2024-08-07,Facebook,Education,Bangalore,Just got the new update installed on my device.,Neutral,-0.07,2154,729,75682
+361,2024-07-03,Twitter,Entertainment,Kolkata,"Terrible packaging, product arrived completely damaged.",Negative,-0.68,4643,170,48293
+362,2024-12-11,Twitter,Food,Pune,"Great customer service, they really went above and beyond!",Positive,0.93,4168,2,5872
+363,2024-08-29,Facebook,Entertainment,Mumbai,Just got the new update installed on my device.,Neutral,-0.1,1466,953,4735
+364,2024-05-07,LinkedIn,Business,Delhi,Never again! This company has completely lost my trust.,Negative,-0.84,2222,845,10308
+365,2024-01-27,Instagram,Food,Kolkata,"Disappointed with the quality, expected so much better.",Negative,-0.65,4225,47,52650
+366,2024-06-08,Facebook,Technology,Chennai,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.91,3741,8,48454
+367,2024-11-14,Instagram,Entertainment,Delhi,"Super impressed with the delivery speed, great service!",Positive,0.85,4847,995,64765
+368,2024-10-06,Instagram,Food,Bangalore,Tried the new restaurant that opened down the street.,Neutral,0.09,3359,24,30639
+369,2024-01-01,LinkedIn,Health,Pune,"Terrible experience, will never use this service again!",Negative,-0.33,2519,106,26995
+370,2024-01-31,Instagram,Business,Delhi,"The food was cold and tasteless, very disappointing.",Negative,-0.71,762,44,30439
+371,2024-07-09,LinkedIn,Business,Bangalore,Downloaded the latest version of the software today.,Neutral,-0.03,4757,97,66347
+372,2024-10-17,Twitter,Entertainment,Pune,Just got promoted! Hard work really does pay off!,Positive,0.35,1070,242,38330
+373,2024-07-20,Facebook,Sports,Hyderabad,"This app is a game changer, highly recommend to everyone!",Positive,0.95,2227,239,9889
+374,2024-10-26,Twitter,Food,Bangalore,Finished reading the report and submitted it on time.,Neutral,0.11,1346,460,61186
+375,2024-04-16,LinkedIn,Sports,Hyderabad,"Great customer service, they really went above and beyond!",Positive,0.68,2170,872,15817
+376,2024-12-22,Reddit,Technology,Mumbai,"Best decision I ever made, so happy with the results!",Positive,0.88,2685,151,12055
+377,2024-01-26,Facebook,Sports,Kolkata,Wasted my entire day dealing with their useless service.,Negative,-0.72,1424,31,53104
+378,2024-05-07,Twitter,Entertainment,Bangalore,The team is working on finalizing the project scope.,Neutral,0.1,1145,124,1667
+379,2024-07-24,Facebook,Business,Pune,"The new feature is brilliant, saves me so much time!",Positive,0.39,688,596,76923
+380,2024-02-03,Instagram,Business,Hyderabad,"Just had the best coffee of my life, highly recommend!",Positive,0.32,1055,94,43556
+381,2024-10-20,LinkedIn,Health,Pune,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.34,3235,508,3964
+382,2024-04-19,Instagram,Sports,Delhi,"The food here is absolutely delicious, will come back!",Positive,0.42,3653,904,19581
+383,2024-11-27,Facebook,Entertainment,Hyderabad,"This tutorial was incredibly helpful, learned so much!",Positive,0.73,4511,490,8092
+384,2024-04-12,Reddit,Food,Pune,Just got promoted! Hard work really does pay off!,Positive,0.4,4453,813,2659
+385,2024-09-05,Facebook,Education,Chennai,The quarterly results have been published online.,Neutral,-0.01,2634,397,35546
+386,2024-01-16,Facebook,Technology,Kolkata,"This app is a game changer, highly recommend to everyone!",Positive,0.72,3864,542,46949
+387,2024-02-21,Instagram,Business,Mumbai,Currently working on a new project at the office.,Neutral,0.19,2183,546,96707
+388,2024-07-17,Facebook,Health,Kolkata,"The new feature is brilliant, saves me so much time!",Positive,0.7,1423,180,31105
+389,2024-01-15,Facebook,Education,Chennai,Wasted my entire day dealing with their useless service.,Negative,-0.36,1164,576,24772
+390,2024-03-30,LinkedIn,Technology,Bangalore,The conference will be held virtually this year.,Neutral,0.02,460,238,78961
+391,2024-06-18,Reddit,Food,Kolkata,"Outstanding quality, exceeded all my expectations!",Positive,0.63,1068,348,94070
+392,2024-03-16,Reddit,Business,Mumbai,"This app is a game changer, highly recommend to everyone!",Positive,0.34,908,866,69082
+393,2024-12-05,LinkedIn,Education,Bangalore,The meeting has been rescheduled to next Monday.,Neutral,-0.05,2757,309,42384
+394,2024-08-11,LinkedIn,Business,Delhi,"So excited about the new update, it's so much better now!",Positive,0.81,1427,724,73759
+395,2024-04-24,Reddit,Health,Mumbai,"Regret buying this, total disappointment all around.",Negative,-0.45,3099,314,96306
+396,2024-01-01,Reddit,Entertainment,Kolkata,Customer support was rude and completely unhelpful.,Negative,-0.88,4648,33,23965
+397,2024-10-16,Twitter,Entertainment,Mumbai,"Regret buying this, total disappointment all around.",Negative,-0.85,2712,763,10298
+398,2024-02-15,Facebook,Entertainment,Bangalore,"This app is a game changer, highly recommend to everyone!",Positive,0.42,2172,214,32807
+399,2024-02-25,Twitter,Technology,Hyderabad,Wasted my entire day dealing with their useless service.,Negative,-0.82,3589,750,55104
+400,2024-07-12,Facebook,Education,Hyderabad,The library closes at 8pm on weekdays.,Neutral,-0.0,830,848,62947
+401,2024-12-17,Instagram,Food,Hyderabad,Received an email about the upcoming system maintenance.,Neutral,0.06,603,818,4479
+402,2024-02-23,Twitter,Sports,Mumbai,"This app is a game changer, highly recommend to everyone!",Positive,0.48,3075,164,96042
+403,2024-11-10,LinkedIn,Business,Bangalore,"Just had the best coffee of my life, highly recommend!",Positive,0.54,3533,965,85773
+404,2024-02-21,Facebook,Food,Mumbai,"The food here is absolutely delicious, will come back!",Positive,0.41,3352,713,72728
+405,2024-05-24,Facebook,Food,Bangalore,"Poor performance and constant errors, very unreliable.",Negative,-0.81,406,402,75043
+406,2024-07-03,Twitter,Entertainment,Bangalore,"Terrible packaging, product arrived completely damaged.",Negative,-0.89,2412,843,86872
+407,2024-01-14,Instagram,Food,Pune,"Terrible packaging, product arrived completely damaged.",Negative,-0.86,2390,1000,10839
+408,2024-07-22,LinkedIn,Entertainment,Pune,"Disappointed with the quality, expected so much better.",Negative,-0.78,2170,93,84230
+409,2024-07-14,Facebook,Food,Hyderabad,"This update ruined everything, please revert the changes!",Negative,-0.74,365,269,57737
+410,2024-10-15,Twitter,Food,Kolkata,"The food was cold and tasteless, very disappointing.",Negative,-0.41,792,87,87674
+411,2024-10-28,Instagram,Education,Bangalore,"Love the new design, very clean and user friendly!",Positive,0.59,3171,838,68595
+412,2024-08-31,Reddit,Food,Hyderabad,"Love the new design, very clean and user friendly!",Positive,0.78,2448,80,51847
+413,2024-09-21,Reddit,Business,Chennai,Went to the store today to pick up a few things.,Neutral,0.0,1207,123,99346
+414,2024-04-08,Instagram,Technology,Hyderabad,"So excited about the new update, it's so much better now!",Positive,0.98,641,699,57167
+415,2024-05-12,Facebook,Business,Kolkata,"This movie was fantastic, totally worth watching!",Positive,0.88,548,89,50968
+416,2024-05-21,Reddit,Entertainment,Kolkata,"Poor performance and constant errors, very unreliable.",Negative,-0.77,101,805,91904
+417,2024-02-27,LinkedIn,Food,Mumbai,Very unhappy with the misleading advertisement.,Negative,-0.45,4641,602,76472
+418,2024-10-15,Twitter,Health,Delhi,"Weather seems okay today, a bit cloudy outside.",Neutral,0.17,4387,901,45171
+419,2024-09-05,Reddit,Education,Hyderabad,The event starts at 7pm at the community center.,Neutral,-0.05,306,176,36199
+420,2024-12-21,LinkedIn,Technology,Hyderabad,"This tutorial was incredibly helpful, learned so much!",Positive,0.73,2715,707,31239
+421,2024-07-09,Twitter,Sports,Kolkata,"Such a heartwarming story, made my whole day better!",Positive,0.94,2482,318,36845
+422,2024-04-26,Instagram,Sports,Pune,"Weather seems okay today, a bit cloudy outside.",Neutral,0.19,3629,792,42156
+423,2024-02-15,Instagram,Entertainment,Mumbai,"The food here is absolutely delicious, will come back!",Positive,0.72,3335,758,63599
+424,2024-09-20,Instagram,Technology,Delhi,The quarterly results have been published online.,Neutral,0.13,4151,413,17879
+425,2024-01-15,Instagram,Food,Kolkata,Downloaded the latest version of the software today.,Neutral,0.15,1644,857,7653
+426,2024-07-03,Instagram,Sports,Delhi,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.34,3802,517,52128
+427,2024-05-03,Facebook,Entertainment,Chennai,"Disappointed with the quality, expected so much better.",Negative,-0.52,3654,181,62304
+428,2024-05-12,Twitter,Sports,Bangalore,Wasted my entire day dealing with their useless service.,Negative,-0.76,3166,50,21452
+429,2024-11-27,Instagram,Business,Mumbai,Tried the new restaurant that opened down the street.,Neutral,0.14,2204,667,53774
+430,2024-03-08,Instagram,Education,Kolkata,"Terrible experience, will never use this service again!",Negative,-0.67,69,229,33181
+431,2024-12-29,Facebook,Entertainment,Hyderabad,Absolutely disgusted with how they handled this situation.,Negative,-0.5,2856,470,33129
+432,2024-11-15,LinkedIn,Education,Bangalore,"Best decision I ever made, so happy with the results!",Positive,0.77,60,523,86916
+433,2024-10-31,Reddit,Sports,Delhi,The quarterly results have been published online.,Neutral,0.02,885,493,8467
+434,2024-05-21,Facebook,Business,Pune,"Incredible performance, absolutely loved every moment!",Positive,0.75,2447,192,19751
+435,2024-11-03,LinkedIn,Business,Delhi,"The food was cold and tasteless, very disappointing.",Negative,-0.37,1146,738,3436
+436,2024-08-02,LinkedIn,Entertainment,Pune,Absolutely disgusted with how they handled this situation.,Negative,-0.82,289,597,92908
+437,2024-12-31,Instagram,Business,Chennai,Tried the new restaurant that opened down the street.,Neutral,-0.06,3897,928,88163
+438,2024-12-02,Reddit,Food,Delhi,"Best decision I ever made, so happy with the results!",Positive,0.89,799,482,16869
+439,2024-04-03,Facebook,Business,Bangalore,"Poor performance and constant errors, very unreliable.",Negative,-0.47,1820,363,29372
+440,2024-06-18,Facebook,Sports,Chennai,Absolutely disgusted with how they handled this situation.,Negative,-0.71,2408,474,15537
+441,2024-11-13,Twitter,Entertainment,Mumbai,This is the worst experience I have had in a long time.,Negative,-0.59,4099,122,89320
+442,2024-03-18,Instagram,Food,Delhi,"Best decision I ever made, so happy with the results!",Positive,0.59,3352,583,60074
+443,2024-09-06,Facebook,Business,Mumbai,"So excited about the new update, it's so much better now!",Positive,0.85,2567,649,7703
+444,2024-03-27,Reddit,Health,Mumbai,"Incredible performance, absolutely loved every moment!",Positive,0.45,4010,804,11639
+445,2024-07-25,LinkedIn,Entertainment,Hyderabad,"The food here is absolutely delicious, will come back!",Positive,0.74,38,38,70063
+446,2024-06-13,Reddit,Food,Bangalore,Feeling motivated and ready to crush my goals today!,Positive,0.97,33,641,96254
+447,2024-02-22,LinkedIn,Education,Chennai,Feeling motivated and ready to crush my goals today!,Positive,0.52,2507,171,8657
+448,2024-08-21,Reddit,Education,Chennai,Just updated my profile picture on social media.,Neutral,0.18,2767,444,90117
+449,2024-09-07,Facebook,Health,Mumbai,Attended a webinar on data analytics this morning.,Neutral,0.2,1350,970,52973
+450,2024-03-08,Instagram,Business,Bangalore,"The new feature is brilliant, saves me so much time!",Positive,0.81,4830,516,22249
+451,2024-11-23,Facebook,Health,Chennai,"Amazing experience today, feeling so happy and grateful!",Positive,0.56,398,608,6386
+452,2024-02-29,LinkedIn,Entertainment,Hyderabad,"Terrible experience, will never use this service again!",Negative,-0.97,1012,560,33226
+453,2024-12-17,Twitter,Sports,Hyderabad,Customer support was rude and completely unhelpful.,Negative,-0.86,827,678,68297
+454,2024-08-02,Twitter,Education,Pune,"This tutorial was incredibly helpful, learned so much!",Positive,0.79,964,289,15043
+455,2024-04-12,Facebook,Health,Chennai,The conference will be held virtually this year.,Neutral,-0.12,1652,366,92300
+456,2024-09-11,Instagram,Business,Hyderabad,"So excited about the new update, it's so much better now!",Positive,0.33,2708,240,458
+457,2024-10-20,LinkedIn,Food,Bangalore,"Just had the best coffee of my life, highly recommend!",Positive,0.93,4191,76,94938
+458,2024-08-21,Facebook,Sports,Hyderabad,Lost all my data because of their poor software quality.,Negative,-0.55,410,102,22998
+459,2024-12-12,Facebook,Entertainment,Pune,Just updated my profile picture on social media.,Neutral,-0.06,949,97,99479
+460,2024-12-05,Instagram,Sports,Delhi,Just got the new update installed on my device.,Neutral,0.14,3585,978,81601
+461,2024-06-24,Instagram,Technology,Hyderabad,"Just had the best coffee of my life, highly recommend!",Positive,0.56,3278,985,59939
+462,2024-09-01,LinkedIn,Business,Kolkata,Just got promoted! Hard work really does pay off!,Positive,0.78,1366,115,17468
+463,2024-03-22,Twitter,Entertainment,Chennai,"Worst product I have ever bought, complete waste of money.",Negative,-0.31,3954,821,74672
+464,2024-07-02,Reddit,Technology,Kolkata,"This update ruined everything, please revert the changes!",Negative,-0.57,1070,494,64079
+465,2024-02-02,Facebook,Business,Delhi,"The food here is absolutely delicious, will come back!",Positive,0.61,101,721,88957
+466,2024-04-24,Facebook,Education,Chennai,This is the worst experience I have had in a long time.,Negative,-0.49,780,443,86832
+467,2024-12-12,LinkedIn,Food,Kolkata,"Terrible packaging, product arrived completely damaged.",Negative,-0.76,4573,913,80435
+468,2024-08-28,LinkedIn,Health,Mumbai,"So excited about the new update, it's so much better now!",Positive,0.65,613,769,64541
+469,2024-01-26,Reddit,Food,Chennai,"This app is a game changer, highly recommend to everyone!",Positive,0.98,3101,412,30901
+470,2024-08-17,Twitter,Health,Hyderabad,"Thrilled with my new phone, the camera quality is stunning!",Positive,0.86,3662,323,15659
+471,2024-07-30,Twitter,Education,Chennai,Just got the new update installed on my device.,Neutral,-0.16,1,845,12013
+472,2024-09-17,Reddit,Food,Pune,The new policy will take effect from next quarter.,Neutral,0.06,3737,973,44776
+473,2024-08-20,Facebook,Education,Kolkata,"Amazing experience today, feeling so happy and grateful!",Positive,0.87,4914,484,94033
+474,2024-12-03,Instagram,Technology,Delhi,Extremely overpriced for such poor quality and service.,Negative,-0.92,2909,849,83155
+475,2024-07-10,Twitter,Technology,Mumbai,Just updated my profile picture on social media.,Neutral,0.02,4033,143,94059
+476,2024-11-08,Instagram,Food,Bangalore,Never again! This company has completely lost my trust.,Negative,-0.93,3218,220,60005
+477,2024-02-25,LinkedIn,Technology,Pune,Tried the new restaurant that opened down the street.,Neutral,0.09,4823,126,59148
+478,2024-03-09,LinkedIn,Technology,Chennai,This is the worst experience I have had in a long time.,Negative,-0.33,397,566,56829
+479,2024-03-31,Reddit,Food,Pune,The conference will be held virtually this year.,Neutral,0.17,1051,106,50878
+480,2024-09-15,LinkedIn,Entertainment,Chennai,"Regret buying this, total disappointment all around.",Negative,-0.38,2033,280,52249
+481,2024-03-09,Instagram,Entertainment,Chennai,Just updated my profile picture on social media.,Neutral,-0.02,4196,306,92046
+482,2024-10-10,Instagram,Food,Mumbai,Cannot believe how bad this product has gotten recently.,Negative,-0.5,2380,703,45358
+483,2024-11-28,Instagram,Education,Chennai,Finished reading the report and submitted it on time.,Neutral,0.19,2640,727,15226
+484,2024-10-19,LinkedIn,Business,Pune,The team is working on finalizing the project scope.,Neutral,-0.01,4373,292,55463
+485,2024-07-14,Instagram,Technology,Pune,Downloaded the latest version of the software today.,Neutral,-0.16,463,204,35093
+486,2024-12-15,Facebook,Food,Kolkata,The package arrived this afternoon as expected.,Neutral,0.19,508,707,38784
+487,2024-08-19,Twitter,Education,Kolkata,"Love the new design, very clean and user friendly!",Positive,0.32,4602,885,29500
+488,2024-09-18,Facebook,Business,Pune,"Poor performance and constant errors, very unreliable.",Negative,-0.73,384,948,50114
+489,2024-01-28,Twitter,Business,Delhi,"This app is a game changer, highly recommend to everyone!",Positive,0.98,1663,635,58173
+490,2024-10-06,Reddit,Food,Kolkata,The quarterly results have been published online.,Neutral,0.1,1585,301,58927
+491,2024-03-29,Reddit,Technology,Hyderabad,"Just had the best coffee of my life, highly recommend!",Positive,0.43,332,438,36683
+492,2024-05-10,Twitter,Sports,Hyderabad,Customer support was rude and completely unhelpful.,Negative,-0.89,1268,40,20246
+493,2024-11-16,Reddit,Health,Pune,The new policy will take effect from next quarter.,Neutral,-0.18,2467,502,75161
+494,2024-06-11,Reddit,Food,Mumbai,So frustrated with the constant bugs and crashes!,Negative,-0.45,4264,69,66309
+495,2024-02-17,Facebook,Food,Mumbai,"Love the new design, very clean and user friendly!",Positive,0.68,2718,339,47390
+496,2024-10-14,Twitter,Technology,Pune,"This tutorial was incredibly helpful, learned so much!",Positive,0.67,2834,456,31602
+497,2024-05-04,Twitter,Business,Delhi,The new policy will take effect from next quarter.,Neutral,0.17,3124,937,14960
+498,2024-01-13,Reddit,Health,Kolkata,"Love the new design, very clean and user friendly!",Positive,0.81,3071,526,66780
+499,2024-11-29,Instagram,Sports,Chennai,"Amazing experience today, feeling so happy and grateful!",Positive,0.51,674,970,12677
+500,2024-11-16,Twitter,Food,Pune,"Love the new design, very clean and user friendly!",Positive,0.67,1746,885,89937
